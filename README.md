@@ -1,5 +1,13 @@
 # Audit Readiness Copilot — Zion Tech Group
 
+## Published time calculator
+
+Time the preparation and verification of one audit sample. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/audit-readiness-copilot/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/audit-readiness-copilot.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/audit-readiness-copilot.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/audit-readiness-copilot.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/audit-readiness-copilot.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-audit-readiness-copilot)
+
+## Project concept
+
 AI audit-readiness copilot — control gaps, evidence status, and auditor Q&A prep — part of the **Zion App Network**.
 
 - 🌐 Live app: https://ziontechgroup.com/audit-readiness-copilot/
@@ -8,11 +16,11 @@ AI audit-readiness copilot — control gaps, evidence status, and auditor Q&A pr
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
-## What it does
+### Intended use
 
 Audit Readiness Copilot turns your evidence and control data into a live readiness score: which controls are audit-proof, which have gaps, and exactly what to fix before the auditor arrives.
 
-## Key features
+### Proposed features
 
 - **Readiness score** — per framework, per control, always current.
 - **Gap remediation plans** — prioritized fixes with owners and dates.
